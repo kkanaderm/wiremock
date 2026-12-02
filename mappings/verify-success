@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/v1/payment/billpayment/verify"
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$[?(@.reference1 == 'B0000001')]"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "bodyFileName": "verify-success-response.json"
+  }
+}
