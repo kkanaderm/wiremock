@@ -4,7 +4,7 @@
   "responseDescription": "Success",
   "requestUID": "{{jsonPath request.body '$.requestUID'}}",
   "endToEndIdentification": "{{jsonPath request.body '$.endToEndIdentification'}}",
-  "billerTransactionDateTime":"{{now offset='0 days' format='yyyy-MM-dd HH:mm:ss'}}",
+  "billerTransactionDateTime":"{{now offset='0 days' format='yyyy-MM-ddTHH:mm:ss'}}",
   "reference1": "{{jsonPath request.body '$.reference1'}}",
   "reference2": "{{jsonPath request.body '$.reference2'}}",
   "billerTranID": "{{jsonPath request.body '$.billerTranID'}}",
