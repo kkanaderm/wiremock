@@ -1,0 +1,8 @@
+{
+  "transactionId": "12345",
+  "referenceNo": "REF202612010001",
+  "amount": 1000.00,
+  "currency": "THB",
+  "status": "SUCCESS",
+  "paymentDate": "2026-12-01T10:15:30+07:00"
+}
