@@ -8,5 +8,5 @@
   "reference1": "{{jsonPath request.body '$.reference1'}}",
   "reference2": "{{jsonPath request.body '$.reference2'}}",
   "billerTranID": "{{jsonPath request.body '$.reference1'}}",
-  "amount": {{jsonPath request.body '$.amount'}}
+  "amount": {{{jsonPath request.body '$.amount'}}}
 }
