@@ -1,0 +1,12 @@
+{
+  "responseType": "verify",
+  "responseCode": "1001",
+  "responseDescription": "Invalid reference1",
+  "requestUID": "{{request.headers.requestUID}}",
+  "endToEndIdentification": "{{jsonPath request.body '$.endToEndIdentification'}}",
+  "billerTransactionDateTime": "{{jsonPath request.body '$.transactionDateTime'}}",
+  "reference1": "{{jsonPath request.body '$.reference1'}}",
+  "reference2": "{{jsonPath request.body '$.reference2'}}",
+  "billerTranID": "{{jsonPath request.body '$.reference1'}}",
+  "amount": {{{jsonPath request.body '$.amount'}}}
+}
