@@ -4,7 +4,7 @@
     "url": "/v1/payment/billpayment/confirm",
     "bodyPatterns": [
       {
-        "matchesJsonPath": "$[?(@.reference1 == 'C0000001')]"
+        "matchesJsonPath": "$[?(@.reference1 == 'B0000001')]"
       }
     ]
   },
