@@ -1,7 +1,7 @@
 {
   "request": {
     "method": "POST",
-    "url": "/v1/payment/billpayment/confirm",
+    "url": "/v1/payment/billpayment/cancel",
     "bodyPatterns": [
       {
         "matchesJsonPath": "$[?(@.reference1 == 'B0000001')]"
