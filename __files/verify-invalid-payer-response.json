@@ -1,7 +1,7 @@
 {
   "responseType": "verify",
   "responseCode": "1005",
-  "responseDescription": "Invalid payer",
+  "responseDescription": "Invalid Payer",
   "requestUID": "{{request.headers.requestUID}}",
   "endToEndIdentification": "{{jsonPath request.body '$.endToEndIdentification'}}",
   "billerTransactionDateTime": "{{jsonPath request.body '$.transactionDateTime'}}",
