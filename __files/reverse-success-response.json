@@ -1,0 +1,8 @@
+{
+  "responseType": "cancel",
+  "responseCode": "0000",
+  "responseDescription": "Success",
+  "requestUID": "{{request.headers.requestUID}}",
+  "endToEndIdentification": "{{jsonPath request.body '$.endToEndIdentification'}}",
+  "billerTransactionDateTime": "{{jsonPath request.body '$.transactionDateTime'}}"
+}
