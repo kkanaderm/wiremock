@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/v1/payment/billpayment/confirm",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$[?(@.reference1 == 'B0000007')]"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "bodyFileName": "confirm-auto-inquiry-amount-response.json",
+    "transformers": ["response-template"]
+  }
+}
