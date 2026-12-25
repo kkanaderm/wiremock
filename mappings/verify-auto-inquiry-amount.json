@@ -13,7 +13,7 @@
     "headers": {
       "Content-Type": "application/json"
     },
-    "bodyFileName": "verify-success-response.json",
+    "bodyFileName": "verify-auto-inquiry-amount-response.json",
     "transformers": ["response-template"]
   }
 }
