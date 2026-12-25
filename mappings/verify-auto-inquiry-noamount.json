@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/v1/payment/billpayment/verify",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$[?(@.reference1 == 'B0000008')]"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "bodyFileName": "verify-auto-inquiry-noamount-response.json",
+    "transformers": ["response-template"]
+  }
+}
